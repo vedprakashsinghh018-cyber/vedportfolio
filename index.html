@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ved Prakash Singh — Project Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">VPS<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="bgCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-tag reveal-up">Available for opportunities</p>
+      <h1 class="hero-name reveal-up">
+        <span class="line">Ved Prakash</span>
+        <span class="line accent">Singh</span>
+      </h1>
+      <p class="hero-role reveal-up">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-desc reveal-up">
+        Full-Stack Developer &amp; aspiring Project Engineer based in New Delhi, India.<br/>
+        Building scalable web applications with React, Angular &amp; Node.js.
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="avatar-box">
+            <div class="avatar-initials">VP</div>
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring ring2"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="2">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="5">0</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="6">0</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>I'm a detail-oriented <strong>Full-Stack Web Developer</strong> and <strong>BCA graduate</strong> from Maharshi Dayanand University, currently certified in Node.js Full Stack Development from DUCAT (2025).</p>
+          <p>My journey spans front-end frameworks, backend infrastructure, and real-world client-facing roles — bridging the gap between engineering and project coordination. I thrive in dynamic environments where I can build, ship, and improve.</p>
+          <p>I'm actively targeting <strong>Project Engineer</strong> roles at high-impact tech organizations where I can contribute meaningfully from day one.</p>
+          <div class="about-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Angular</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Java</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Agile</span>
+          </div>
+          <a href="mailto:18vedprakashsingh@gmail.com" class="btn btn-primary mt-2">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Tech Stack</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-icon">⟨/⟩</span> Frontend</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>React.js</span><span>85%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Angular</span><span>80%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>HTML5 / CSS3</span><span>90%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>JavaScript (ES6+)</span><span>82%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-icon">{ }</span> Backend</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Node.js</span><span>80%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Express.js</span><span>75%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Java</span><span>70%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>REST APIs</span><span>78%</span></div>
+              <div class="bar-bg"><div class="bar-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><span class="cat-icon">⚙</span> Tools &amp; Others</h3>
+          <div class="tools-cloud">
+            <span class="tool-pill">VS Code</span>
+            <span class="tool-pill">Git</span>
+            <span class="tool-pill">Eclipse</span>
+            <span class="tool-pill">npm</span>
+            <span class="tool-pill">Postman</span>
+            <span class="tool-pill">MongoDB</span>
+            <span class="tool-pill">Agile/Scrum</span>
+            <span class="tool-pill">MVC Architecture</span>
+            <span class="tool-pill">Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jul 2024 – Dec 2024</div>
+          <div class="timeline-card">
+            <div class="tcard-header">
+              <h3>Associate — Operations &amp; Client Management</h3>
+              <span class="company-badge">AP Finserv Pvt Ltd</span>
+            </div>
+            <ul class="tcard-list">
+              <li>Managed 50+ client accounts ensuring 100% documentation compliance and accuracy.</li>
+              <li>Coordinated cross-functional communication between financial advisors and clients.</li>
+              <li>Assisted in presenting structured financial programs improving team conversion efficiency.</li>
+              <li>Demonstrated strong project coordination across multiple concurrent client workstreams.</li>
+            </ul>
+            <div class="tcard-tags">
+              <span>Client Management</span>
+              <span>Coordination</span>
+              <span>Documentation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2024 – Mar 2024</div>
+          <div class="timeline-card">
+            <div class="tcard-header">
+              <h3>Brand Ambassador — Event &amp; Promotions Coordinator</h3>
+              <span class="company-badge">Krayonnz</span>
+            </div>
+            <ul class="tcard-list">
+              <li>Represented company at trade shows, product launches and promotional events.</li>
+              <li>Engaged 100+ attendees per event through live product demos and branded materials.</li>
+              <li>Organized event displays and logistics, applying project planning in fast-paced environments.</li>
+            </ul>
+            <div class="tcard-tags">
+              <span>Event Management</span>
+              <span>Stakeholder Engagement</span>
+              <span>Leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025</div>
+          <div class="timeline-card">
+            <div class="tcard-header">
+              <h3>Full Stack Certification — Node.js</h3>
+              <span class="company-badge">DUCAT Institute</span>
+            </div>
+            <ul class="tcard-list">
+              <li>Completed intensive training in Node.js, Express, React, REST APIs and MongoDB.</li>
+              <li>Built multiple end-to-end projects through complete software development lifecycle.</li>
+            </ul>
+            <div class="tcard-tags">
+              <span>Node.js</span>
+              <span>React</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-num">01</div>
+          <div class="project-img-area">
+            <div class="project-mock">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-content">
+                <div class="mock-line w80"></div>
+                <div class="mock-line w60"></div>
+                <div class="mock-line w90"></div>
+                <div class="mock-line w50"></div>
+                <div class="mock-block"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type">Full Stack</span>
+            <h3 class="project-title">Full-Stack CRUD Application</h3>
+            <p class="project-desc">End-to-end web application with RESTful API architecture, React front-end, and Node.js/Express backend with MongoDB data storage. Covers complete project lifecycle from design to deployment.</p>
+            <div class="project-tech">
+              <span>React.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">View Code →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-num">02</div>
+          <div class="project-img-area">
+            <div class="project-mock angular-mock">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-content">
+                <div class="mock-nav"></div>
+                <div class="mock-line w70"></div>
+                <div class="mock-line w85"></div>
+                <div class="mock-cards">
+                  <div class="mock-card-sm"></div>
+                  <div class="mock-card-sm"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type">Frontend SPA</span>
+            <h3 class="project-title">Responsive Angular SPA</h3>
+            <p class="project-desc">Dynamic single-page application built with Angular using component architecture, two-way data binding, and modern responsive CSS for mobile, tablet, and desktop environments.</p>
+            <div class="project-tech">
+              <span>Angular</span><span>TypeScript</span><span>CSS3</span><span>HTML5</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">View Code →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-num">03</div>
+          <div class="project-img-area">
+            <div class="project-mock java-mock">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-content">
+                <div class="mock-code-line"></div>
+                <div class="mock-code-line w70"></div>
+                <div class="mock-code-line w85"></div>
+                <div class="mock-code-line w50"></div>
+                <div class="mock-code-line w90"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type">Backend / Java</span>
+            <h3 class="project-title">Java Backend Service</h3>
+            <p class="project-desc">Server-side Java application implementing core OOP principles, REST endpoint design, and data processing logic. Built using Eclipse with modular architecture for scalability.</p>
+            <div class="project-tech">
+              <span>Java</span><span>OOP</span><span>REST</span><span>Eclipse</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link">View Code →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-year">2025</div>
+          <div class="edu-info">
+            <h3>Node.js Full Stack Development</h3>
+            <span class="edu-inst">DUCAT Institute of Technology</span>
+            <p>Certification in full stack development covering Node.js, React, MongoDB, REST APIs and agile project workflows.</p>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2021–2024</div>
+          <div class="edu-info">
+            <h3>Bachelor of Computer Application (BCA)</h3>
+            <span class="edu-inst">Maharshi Dayanand University (MDU)</span>
+            <p>Core computer science curriculum including programming, databases, web technologies, and software engineering.</p>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2019–2021</div>
+          <div class="edu-info">
+            <h3>Higher Secondary Certificate</h3>
+            <span class="edu-inst">Daisy Dales Senior Secondary School (CBSE)</span>
+            <p>Humanities stream with strong focus on analytical and communication skills.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-intro">I'm actively looking for <strong>Project Engineer</strong> and <strong>Full-Stack Developer</strong> roles. Whether you have a question, an opportunity, or just want to connect — my inbox is always open.</p>
+          <div class="contact-details">
+            <a href="tel:+919871930768" class="contact-item">
+              <span class="ci-icon">📞</span>
+              <span>+91 9871930768</span>
+            </a>
+            <a href="mailto:18vedprakashsingh@gmail.com" class="contact-item">
+              <span class="ci-icon">✉️</span>
+              <span>18vedprakashsingh@gmail.com</span>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <span>New Delhi – 110019, India</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message →</button>
+          <p class="form-success" id="formSuccess">✓ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">VPS<span class="dot">.</span></span>
+      <p>Designed &amp; Built by <strong>Ved Prakash Singh</strong> · New Delhi 2025</p>
+      <div class="footer-links">
+        <a href="mailto:18vedprakashsingh@gmail.com">Email</a>
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
